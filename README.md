@@ -38,13 +38,11 @@ cd backend
 npm install
 npm run dev
 
-
 cd frontend
 npm install
 npm run dev
 
 ```
-
 ### 4. Environment Variables
 
 Create a `.env` file inside the `backend` folder and add:
