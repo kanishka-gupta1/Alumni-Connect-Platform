@@ -34,8 +34,6 @@ Alumni_Connect/
 git clone https://github.com/kanishka-gupta1/Alumni-Connect-Platform.git
 cd Alumni-Connect-Platform
 
-
-
 cd backend
 npm install
 npm run dev
